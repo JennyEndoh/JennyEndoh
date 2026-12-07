@@ -1,3 +1,4 @@
+
 # 💜 JennyEndoh | Data Analyst in Progress
 
 <div align="center">
@@ -51,7 +52,7 @@ Mi objetivo es convertirme en Data Analyst y crear proyectos que resuelvan probl
 
 <img src="https://img.shields.io/badge/Pandas-Learning-9B59B6?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-Learning-9B59B6?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-Learning-9B59B6?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel-Learning-9B59B6?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
 <img src="https://img.shields.io/badge/Power_BI-Learning-9B59B6?style=for-the-badge&logo=powerbi&logoColor=white" />
 
 </div>
@@ -64,20 +65,52 @@ Here are some projects I'm working on to develop my Data Analytics skills.
 
 Estos son algunos de los proyectos con los que estoy desarrollando mis habilidades como analista de datos.
 
-### 💜 01. Visits Analysis | Análisis de visitas
+### 💜 01. Nursery Quality Control | Control de calidad de vivero
 
-**Python · Data Cleaning · Exploratory Data Analysis**
+**Python · Pandas · Data Cleaning · Exploratory Data Analysis**
 
-🇬🇧 An introductory data analysis project focused on processing visit records, cleaning datasets and exploring useful business metrics.
+🇬🇧 A practical data analysis project focused on exploring a nursery dataset, defining business questions and investigating data quality to extract meaningful insights.
 
-🇪🇸 Proyecto de análisis de datos centrado en el tratamiento de registros de visitas, limpieza de datos y exploración de métricas de negocio.
+🇪🇸 Proyecto práctico de análisis de datos centrado en la exploración de un conjunto de datos de vivero, la definición de preguntas de negocio y el análisis de la calidad de los datos para extraer conclusiones útiles.
 
 **What I'm practicing | Qué estoy practicando:**
-- Data cleaning and normalization.
-- Python functions and dictionaries.
-- Calculating KPIs and business metrics.
-- Extracting meaningful conclusions.
-- 
+- Defining business questions.
+- Data exploration and understanding.
+- Data quality analysis.
+- Data preparation and cleaning.
+- Documenting the analytical process.
+
+🔗 **[View repository | Ver repositorio](https://github.com/JennyEndoh/proyecto-01-control-calidad-vivero)**
+
+---
+
+### 💜 02. Gestión de inventario | Alerta de reposición.
+🇬🇧 This project involves developing a Python program to manage warehouse inventory.
+
+The system will process sales and returns, update product stock levels, and monitor inventory management.
+
+Additionally, it will identify products that need restocking and calculate the value of the available inventory.
+
+🇪🇸 Este proyecto consiste en desarrollar un programa en Python que permita gestionar el inventario de un almacén.
+
+El sistema procesará ventas y devoluciones, actualizará las existencias de los productos y comprobará la gestión de stock.
+
+Además, permitirá identificar productos que necesitan reposición y calcular el valor del inventario disponible.
+
+**What I'm practicing | Qué estoy practicando:**
+
+·Inventario actualizado después de procesar las transacciones.
+
+·Número de transacciones aceptadas e incidencias detectadas.
+
+·Detalle de los errores encontrados.
+
+·Valor económico total del inventario.
+
+·Productos que necesitan reposición y unidades necesarias.
+
+🔗 **[View repositoriy | Ver respositorio](https://github.com/JennyEndoh/proyecto-08-gestor-inventario.git)**
+
 ---
 
 ## 📈 GitHub Analytics | Estadísticas
